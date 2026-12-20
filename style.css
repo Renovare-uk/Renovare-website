@@ -59,3 +59,13 @@ input:focus,textarea:focus{outline:none;border-bottom-color:var(--or)}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:1.2rem;background:var(--ink);color:var(--paper);font-size:.85rem}
 footer a{color:var(--or)}
 @media (max-width:820px){.stg,.pair,.yn,.spec>div{grid-template-columns:1fr}.yn>div+div{border-top:3px solid var(--ink)}}
+
+/* four steps as a 2x2 grid: 1 and 2 on the first row, 3 and 4 on the second */
+#process{border-bottom:3px solid var(--ink)}
+#process>.in{padding-bottom:2.5rem}
+.steps{display:grid;grid-template-columns:1fr 1fr;border-top:3px solid var(--ink)}
+.steps .stg{display:block;border-bottom:3px solid var(--ink);padding:3rem 2.2rem;min-height:460px}
+.steps .stg:nth-child(odd){border-right:3px solid var(--ink)}
+.steps .stg:nth-last-child(-n+2){border-bottom:0}
+.steps .stg>div{max-width:none}
+@media (max-width:820px){.steps{grid-template-columns:1fr}.steps .stg{border-right:0!important;border-bottom:3px solid var(--ink);min-height:0}.steps .stg:nth-last-child(-n+2){border-bottom:3px solid var(--ink)}.steps .stg:last-child{border-bottom:0}}
